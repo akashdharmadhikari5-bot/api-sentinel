@@ -272,15 +272,15 @@ The dashboard has been refactored into a modular, responsive architecture styled
 - **Configurable Polling**: Live/pause controls with 1s, 2s, 5s, 10s intervals.
 - **Endpoint Detail Drawer**: Includes an instant "Copy as cURL" button for quick verification.
 
-  ### Dashboard Screenshots
-![Dashboard Overview](docs/screenshots/dashboard-home.png)
-![Risk Gauge & Blocked Timeline](docs/screenshots/dashboard-risk-blocked.png)
-![Endpoint Inventory](docs/screenshots/endpoints-inventory.png)
-![Security Alerts](docs/screenshots/security-alerts.png)
-![Blocked Requests](docs/screenshots/blocked-requests.png)
-![User Threat Profiles](docs/screenshots/user-threat-profiles.png)
-![Reports & Exports](docs/screenshots/reports-exports.png)
-![Setup & Configuration](docs/screenshots/setup-configuration.png)
+ ### Dashboard Screenshots
+![Dashboard Overview](docs/screenshots/Screenshot%20(2204).png)
+![Endpoint Inventory](docs/screenshots/Screenshot%20(2193).png)
+![Security Alerts](docs/screenshots/Screenshot%20(2194).png)
+![Blocked Requests](docs/screenshots/Screenshot%20(2195).png)
+![Blocked Requests Log](docs/screenshots/Screenshot%20(2196).png)
+![User Threat Profiles](docs/screenshots/Screenshot%20(2197).png)
+![Reports & Exports](docs/screenshots/Screenshot%20(2198).png)
+![Setup & Configuration](docs/screenshots/Screenshot%20(2199).png)
 
 [Executive Security Assessment Report (PDF)](docs/api-sentinel-security-report.pdf)
 
